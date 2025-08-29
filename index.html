@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>End-to-End HubSpot CRM & Automations | Case Study</title>
+  <meta name="description" content="End-to-end HubSpot CRM + Make.com automations + GTM/GA4 + Looker Studio analytics built from scratch for a multi-location services business." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0d12; --card:#121622; --muted:#a7b1c2; --text:#e7ecf3; --accent:#79ffe1; --accent2:#4ea1ff;
+      --ring: rgba(121,255,225,0.35);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; background:linear-gradient(180deg,#0b0d12 0%, #0e1320 100%); color:var(--text); font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto; }
+    a { color: var(--accent2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px; }
+    header.hero { display:grid; grid-template-columns: 1fr; gap:16px; padding: 32px 0 12px; }
+    .badge { display:inline-flex; gap:8px; align-items:center; padding:6px 10px; border:1px solid #24344f; border-radius: 999px; color: var(--muted); font-size: 12px; backdrop-filter: blur(6px); background: rgba(255,255,255,0.02); }
+    h1 { font-size: clamp(28px, 4vw, 46px); line-height: 1.05; margin: 8px 0 6px; }
+    .lede { color: var(--muted); font-size: 16px; max-width: 75ch; }
+    .cards { display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:14px; margin: 18px 0 32px; }
+    .card { background: linear-gradient(180deg,#121622 0%, #0f1321 100%); border:1px solid #1e2a41; border-radius: 16px; padding: 16px; }
+    .card h4 { margin:0 0 6px; font-size:12px; color:#9bb0ce; letter-spacing:.12em; text-transform:uppercase; }
+    .card p { margin:0; font-weight:600; }
+    section { margin: 34px 0; }
+    h2 { font-size: 22px; margin: 0 0 12px; }
+    h3 { font-size: 18px; margin: 18px 0 6px; }
+    p { color: var(--muted); }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap:18px; }
+    .callout { border-left:3px solid var(--accent); padding: 8px 12px; border-radius: 8px; background: rgba(121,255,225,0.04); }
+    .pill { display:inline-block; padding:6px 10px; border:1px solid #22334e; border-radius:999px; margin:4px 6px 0 0; color:#b9c6da; font-size:13px; }
+    .kbd { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; background:#0a0f1a; border:1px solid #1c2537; padding:2px 6px; border-radius:6px; }
+    .gallery { display:grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap:12px; }
+    .shot { border:1px solid #1e2a41; border-radius: 12px; overflow:hidden; background:#0c111b; height: 180px; display:flex; align-items:center; justify-content:center; color:#546887; font-size:13px; }
+    .impact { display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+    .impact .card { border-color:#1a2b39; }
+    footer { margin: 40px 0 24px; color:#7f93b1; font-size: 14px; display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+    .btn { display:inline-flex; gap:8px; align-items:center; padding:10px 14px; border-radius:10px; color:#001018; background:linear-gradient(90deg,var(--accent),#58c7f3); font-weight:700; border:0; box-shadow: 0 0 0 6px var(--ring); }
+    .btn:hover { opacity:.95; }
+    .sep { height:1px; background:linear-gradient(90deg, transparent, #21314c, transparent); margin: 24px 0; }
+    /* Simple anchor nav */
+    nav { position: sticky; top:0; backdrop-filter: blur(10px); background: rgba(10,12,20,0.45); border-bottom:1px solid #19243a; z-index: 10; }
+    nav .inner { max-width:1080px; margin:0 auto; padding:10px 24px; display:flex; gap:14px; overflow:auto; }
+    nav a { color:#b6c6de; font-size:14px; padding:8px 10px; border-radius:8px; border:1px solid transparent; white-space:nowrap; }
+    nav a:hover { border-color:#21314c; background:#0e1422; text-decoration:none; }
+    .logo { font-weight:800; letter-spacing:.02em; color:var(--text); }
+    .sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); border:0; }
+    .kbd-row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"CreativeWork",
+    "name":"End-to-End HubSpot CRM & Automations",
+    "author": {"@type":"Person","name":"Navneeth Ramachandran"},
+    "about":["HubSpot","Make.com","GTM","GA4","Looker Studio"],
+    "description":"A from-scratch CRM, automation and analytics build for a multi-location services business.",
+    "inLanguage":"en"
+  }
+  </script>
+</head>
+<body>
+  <nav>
+    <div class="inner">
+      <span class="logo">Portfolio · HubSpot/CRM Case Study</span>
+      <a href="#context">Context</a>
+      <a href="#role">My Role</a>
+      <a href="#solution">Solution</a>
+      <a href="#impact">Impact</a>
+      <a href="#stack">Tech Stack</a>
+      <a href="#docs">Docs</a>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <header class="hero">
+      <span class="badge">From-scratch build · Scalable · Sweden</span>
+      <h1>End‑to‑End HubSpot CRM & Automations</h1>
+      <p class="lede">Architected and implemented a production CRM & marketing automation ecosystem with <strong>HubSpot</strong>, <strong>Make.com</strong>, and a unified analytics layer (<strong>GTM</strong>, <strong>GA4</strong>, <strong>Looker Studio</strong>) for a multi‑location electrical services business.</p>
+      <div class="cards">
+        <div class="card"><h4>Role</h4><p>Architect & Implementer</p></div>
+        <div class="card"><h4>Timeline</h4><p>2025 · 6–10 weeks</p></div>
+        <div class="card"><h4>Client</h4><p>Multi-location B2C services (Sweden)</p></div>
+        <div class="card"><h4>Highlights</h4><p>Lead flow automation · Quote approval → booking · Multi‑site tracking</p></div>
+      </div>
+    </header>
+
+    <div class="sep"></div>
+
+    <section id="context">
+      <h2>Context & Problem</h2>
+      <p>Before this build, there was no central CRM, lead handling was manual (forms, emails, phone calls), and analytics were fragmented per site. The business needed a <strong>scalable foundation</strong> that unified capture → CRM → automation → reporting across present and future local websites.</p>
+      <div class="callout">Goals: centralize leads, standardize the sales pipeline, automate repetitive steps (alerts, follow‑ups, forms, booking), and enable analytics that compare sites while supporting growth.</div>
+    </section>
+
+    <section id="role">
+      <h2>My Role & Responsibilities</h2>
+      <ul>
+        <li>Requirements discovery with stakeholders; translated into CRM pipeline, properties, and SLAs.</li>
+        <li>Designed the end‑to‑end architecture (HubSpot ↔ Make ↔ Slack/Calendar/Sheets ↔ GTM/GA4 ↔ Looker Studio).</li>
+        <li>Implemented HubSpot objects, forms, templates, and property model (incl. site tracking fields).</li>
+        <li>Built Make.com scenarios for new leads, quote approval, ROT/Grön teknik, self‑inspection, reminders, and alerts.</li>
+        <li>Set up a master GTM container and GA4 with one property & multiple streams, then shipped Looker Studio dashboards.</li>
+        <li>Produced handover docs and operational guidelines (e.g., calendar/booking field formatting).</li>
+      </ul>
+    </section>
+
+    <section id="solution">
+      <h2>Solution Overview</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>HubSpot CRM</h3>
+          <p>Custom pipeline stages (Lead → Quote → Booking → ROT/Grön teknik → Invoicing → Closed), forms (Quote Approval, ROT, Egenkontroll, Call Request) and templates. Hidden fields carry <span class="kbd">site_id</span> for multi‑site attribution.</p>
+          <div class="gallery">
+            <div class="shot">Add a screenshot of pipeline / forms</div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Make.com Automations</h3>
+          <p>Scenarios for New Lead (Privat/Batteri/Laddbox & Företag/BRF), Slack alerts, Quote → Booking with technician calendar invites, ROT & Grön teknik flows, Egenkontroll follow‑ups and thank‑you emails. Data store/Sheets used where appropriate.</p>
+          <div class="gallery">
+            <div class="shot">Add a screenshot of a Make scenario</div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Analytics (GTM + GA4 + Looker Studio)</h3>
+          <p>Single GTM master container across sites with event coverage: <span class="kbd">form_submit</span>, <span class="kbd">phone_click</span>, <span class="kbd">email_click</span>, engagement. GA4 uses one property with multiple streams; <span class="kbd">site_id</span> ensures site‑level filtering. Looker Studio dashboards for performance, SEO, and attribution.</p>
+          <div class="gallery">
+            <div class="shot">Add dashboard snapshot (Website / SEO / Attribution)</div>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Operational Standards</h3>
+          <p>Guidelines for consistent calendar invite formatting, and a documented 6‑step flow to onboard new sites (create stream, update GTM lookups, publish, install GTM, test, confirm dashboards).</p>
+          <div class="gallery">
+            <div class="shot">Add snippet of booking field formatting guide</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact">
+      <h2>Impact & Results</h2>
+      <div class="impact">
+        <div class="card"><h4>Manual Work ↓</h4><p><strong>~80%</strong> reduction in manual lead handling via automation.</p></div>
+        <div class="card"><h4>Time Saved</h4><p><strong>50+ hrs/mo</strong> saved across sales/admin.</p></div>
+        <div class="card"><h4>Scalability</h4><p>New local sites can be onboarded in <strong>&lt; 1 hour</strong>.</p></div>
+        <div class="card"><h4>Visibility</h4><p>Real‑time dashboards for conversions, SEO and growth opportunities.</p></div>
+      </div>
+      <p class="lede">Business value: faster response to leads, fewer errors, consistent data, and clear insights for investment decisions.</p>
+    </section>
+
+    <section id="stack">
+      <h2>Tech Stack</h2>
+      <div>
+        <span class="pill">HubSpot</span>
+        <span class="pill">Make.com</span>
+        <span class="pill">Slack</span>
+        <span class="pill">Google Tag Manager</span>
+        <span class="pill">Google Analytics 4</span>
+        <span class="pill">Looker Studio</span>
+        <span class="pill">WordPress</span>
+        <span class="pill">Google Sheets</span>
+      </div>
+    </section>
+
+    <section id="docs">
+      <h2>Documentation & Links</h2>
+      <p>For confidentiality, identifiers and tokens are omitted. Public artifacts below are sanitized.</p>
+      <ul>
+        <li>📄 <em>Architecture overview (PDF)</em> – <a href="#" title="Add a link to your public/sanitized PDF in this repo under /docs">/docs/architecture-overview.pdf</a></li>
+        <li>📄 <em>Analytics setup (PDF)</em> – <a href="#">/docs/analytics-gtm-ga4-looker.pdf</a></li>
+        <li>📄 <em>Automations catalog (PDF)</em> – <a href="#">/docs/make-automations.pdf</a></li>
+        <li>📄 <em>Operational guides (PDF)</em> – <a href="#">/docs/booking-field-formatting.pdf</a></li>
+      </ul>
+      <div class="kbd-row">
+        <span>Repo tips:</span>
+        <span class="kbd">/index.html</span>
+        <span class="kbd">/docs/*</span>
+        <span class="kbd">/images/*</span>
+        <span class="kbd">/CNAME</span>
+      </div>
+    </section>
+
+    <div class="sep"></div>
+
+    <footer>
+      <div>© <span id="y"></span> Navneeth Ramachandran</div>
+      <div>
+        <a href="mailto:your.email@example.com">Email</a> ·
+        <a href="https://github.com/your-github" target="_blank" rel="noreferrer">GitHub</a> ·
+        <a href="https://www.linkedin.com/in/your-linkedin" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+      <button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to top ↑</button>
+    </footer>
+  </div>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
